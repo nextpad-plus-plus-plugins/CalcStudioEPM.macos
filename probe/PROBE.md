@@ -32,7 +32,7 @@ word completion, and `SET ` must open the SET-options list. Closes its tab.
 one-time "language installed — restart" alert at first launch and the slot
 wedges. Real users see that notice once; documented in the README.
 
-## Expected PASS list (14)
+## Expected PASS list (13) — validated 2026-12-28, ALL PASS
 
 - menu 'Configure EPM Connection' / 'Pull Calculations' / 'Deploy Active Tab' /
   'Dimension Navigator' / 'About CalcStudio…' present (5)

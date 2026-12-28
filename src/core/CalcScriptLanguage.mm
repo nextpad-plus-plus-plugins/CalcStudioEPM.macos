@@ -318,7 +318,19 @@ InstallResult ensureInstalled(const std::string& nppSettingsDir, const Progress&
     for (const Target& t : {Target{f.light, false, lightOld, f.lightExists},
                             Target{f.dark, true, darkOld, f.darkExists}}) {
         if (t.exists && !t.outdated) continue;
-        writeOurs(t.path, build(catalog, t.darkMode), ui);
+        std::string content = build(catalog, t.darkMode);
+        if (t.exists && readFileOr(t.path, "") == content) {
+            // The file already holds exactly what this version generates —
+            // only the ledger entry was missing (fresh config dir, migrated
+            // machine, or a pre-seeded probe slot). Adopt it silently: no
+            // rewrite, no "updated — restart" notice.
+            UiState::GeneratedFile rec;
+            rec.hash = hashOf(content);
+            rec.version = StyleVersion;
+            ui.languageFiles[lower(t.path)] = rec;
+            continue;
+        }
+        writeOurs(t.path, content, ui);
         report(log, std::string(t.outdated ? "Updated" : "Installed") + " user language '" +
                     (t.darkMode ? DarkName : Name) + "': " + t.path);
         if (t.outdated) result.updated = true;

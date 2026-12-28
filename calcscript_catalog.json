@@ -1,0 +1,2787 @@
+{
+  "Rules": {
+    "block.command-in-member-block": "error",
+    "block.outside-member-block": "error",
+    "block.unbalanced": "error",
+    "command.unknown-set": "warning",
+    "datacopy.missing-to": "error",
+    "fix.empty": "error",
+    "fixparallel.nested": "error",
+    "function.argument-count": "error",
+    "function.missing-parentheses": "error",
+    "function.unknown": "error",
+    "if.assignment": "error",
+    "member.not-in-cube": "warning",
+    "member.unknown": "warning",
+    "member.unknown-unquoted": "off",
+    "rtp.unknown-variable": "warning",
+    "subvar.unknown": "warning",
+    "subvar.wrong-cube": "warning",
+    "syntax.missing-semicolon": "error",
+    "syntax.unbalanced-brackets": "error",
+    "syntax.unterminated-comment": "error",
+    "syntax.unterminated-expression": "error",
+    "syntax.unterminated-prompt": "error",
+    "syntax.unterminated-string": "error",
+    "template.missing-argument": "error",
+    "template.not-found": "warning",
+    "template.unknown-dtp": "warning",
+    "text.smart-characters": "error",
+    "threadvar.outside-fixparallel": "warning"
+  },
+  "Functions": [
+    {
+      "Name": "@ABS",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@ABS(expression)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@ACCUM",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@ACCUM(mbrName, rangeList)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@ALIAS",
+      "MinArgs": 1,
+      "MaxArgs": 2,
+      "Syntax": "@ALIAS(mbrName [, altAliasTable])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@ALLANCESTORS",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@ALLANCESTORS(mbrName)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@ALLOCATE",
+      "MinArgs": 4,
+      "MaxArgs": 9,
+      "Syntax": "@ALLOCATE(amount, allocationRange, basisMbr, [roundMbr], method [, methodParams] [, round [, numDigits] [, roundErr]])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@ANCEST",
+      "MinArgs": 2,
+      "MaxArgs": 3,
+      "Syntax": "@ANCEST(dimName, genLevNum [, mbrName])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@ANCESTORS",
+      "MinArgs": 1,
+      "MaxArgs": 2,
+      "Syntax": "@ANCESTORS(mbrName [, genLevNum | genLevName])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@ANCESTVAL",
+      "MinArgs": 2,
+      "MaxArgs": 3,
+      "Syntax": "@ANCESTVAL(dimName, genLevNum [, mbrName])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@ATTRIBUTE",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@ATTRIBUTE(attMbrName)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@ATTRIBUTEBVAL",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@ATTRIBUTEBVAL(attDimName)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@ATTRIBUTESVAL",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@ATTRIBUTESVAL(attDimName)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@ATTRIBUTEVAL",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@ATTRIBUTEVAL(attDimName)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@AVG",
+      "MinArgs": 2,
+      "MaxArgs": -1,
+      "Syntax": "@AVG(SKIPNONE | SKIPMISSING | SKIPZERO | SKIPBOTH, expList)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@AVGRANGE",
+      "MinArgs": 2,
+      "MaxArgs": 3,
+      "Syntax": "@AVGRANGE(SKIPNONE | SKIPMISSING | SKIPZERO | SKIPBOTH, mbrName [, XrangeList])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@BETWEEN",
+      "MinArgs": 2,
+      "MaxArgs": 3,
+      "Syntax": "@BETWEEN(mbrName1, mbrName2)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@CALCMODE",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CALCMODE(CELL | BLOCK | TOPDOWN | BOTTOMUP)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@CHILDREN",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CHILDREN(mbrName)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@COMPOUND",
+      "MinArgs": 2,
+      "MaxArgs": 3,
+      "Syntax": "@COMPOUND(balanceMbr, rateMbrConst [, XrangeList])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@COMPOUNDGROWTH",
+      "MinArgs": 2,
+      "MaxArgs": 3,
+      "Syntax": "@COMPOUNDGROWTH(principalMbr, rateMbrConst [, XrangeList])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@CONCATENATE",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CONCATENATE(String1, String2)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@CORRELATION",
+      "MinArgs": 3,
+      "MaxArgs": 3,
+      "Syntax": "@CORRELATION(SKIPNONE | SKIPMISSING | SKIPZERO | SKIPBOTH, expList1, expList2)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@COUNT",
+      "MinArgs": 2,
+      "MaxArgs": -1,
+      "Syntax": "@COUNT(SKIPNONE | SKIPMISSING | SKIPZERO | SKIPBOTH, expList)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@CREATEBLOCK",
+      "MinArgs": 1,
+      "MaxArgs": -1,
+      "Syntax": "@CREATEBLOCK(mbrList)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@CURGEN",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CURGEN(dimName)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@CURLEV",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CURLEV(dimName)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@CURRMBR",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CURRMBR(dimName)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@CURRMBRRANGE",
+      "MinArgs": 3,
+      "MaxArgs": 5,
+      "Syntax": "@CURRMBRRANGE(dimName, {GEN | LEV}, genLevNum, [startOffset], [endOffset])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@DATEDIFF",
+      "MinArgs": 3,
+      "MaxArgs": 3,
+      "Syntax": "@DATEDIFF(date1, date2, date_part)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@DATEPART",
+      "MinArgs": 2,
+      "MaxArgs": 3,
+      "Syntax": "@DATEPART(date, date_part [, locale])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@DATEROLL",
+      "MinArgs": 3,
+      "MaxArgs": 3,
+      "Syntax": "@DATEROLL(date, date_part, number)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@DECLINE",
+      "MinArgs": 4,
+      "MaxArgs": 5,
+      "Syntax": "@DECLINE(costMbr, salvageMbrConst, lifeMbrConst, factorMbrConst [, XrangeList])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@DESCENDANTS",
+      "MinArgs": 1,
+      "MaxArgs": 2,
+      "Syntax": "@DESCENDANTS(mbrName [, genLevNum | genLevName])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@DISCOUNT",
+      "MinArgs": 3,
+      "MaxArgs": 4,
+      "Syntax": "@DISCOUNT(cashMbr, rateMbrConst, dateMbrConst [, XrangeList])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@ENUMVALUE",
+      "MinArgs": 1,
+      "MaxArgs": 2,
+      "Syntax": "@ENUMVALUE(enumList, enumValue)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@EQUAL",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@EQUAL(mbrName, mbrName)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@EXP",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@EXP(expression)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@EXPAND",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@EXPAND(rangeFunction, dimName)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@FACTORIAL",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@FACTORIAL(expression)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@FORMATDATE",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@FORMATDATE(date, format)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@GEN",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@GEN(mbrName)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@GENMBRS",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@GENMBRS(dimName, genName | genNum)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@GROWTH",
+      "MinArgs": 2,
+      "MaxArgs": 3,
+      "Syntax": "@GROWTH(principalMbr, rateMbrConst [, XrangeList])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@IALLANCESTORS",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@IALLANCESTORS(mbrName)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@IANCESTORS",
+      "MinArgs": 1,
+      "MaxArgs": 2,
+      "Syntax": "@IANCESTORS(mbrName [, genLevNum | genLevName])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@ICHILDREN",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@ICHILDREN(mbrName)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@IDESCENDANTS",
+      "MinArgs": 1,
+      "MaxArgs": 2,
+      "Syntax": "@IDESCENDANTS(mbrName [, genLevNum | genLevName])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@ILANCESTORS",
+      "MinArgs": 1,
+      "MaxArgs": -1,
+      "Syntax": "@ILANCESTORS(mbrList [, genLevNum])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@ILDESCENDANTS",
+      "MinArgs": 1,
+      "MaxArgs": -1,
+      "Syntax": "@ILDESCENDANTS(mbrList [, genLevNum])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@ILSIBLINGS",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@ILSIBLINGS(mbrName)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@INT",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@INT(expression)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@INTEREST",
+      "MinArgs": 2,
+      "MaxArgs": 3,
+      "Syntax": "@INTEREST(cashMbr, rateMbrConst [, XrangeList])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@INTERSECT",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@INTERSECT(list1, list2)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@IRDESCENDANTS",
+      "MinArgs": 1,
+      "MaxArgs": 2,
+      "Syntax": "@IRDESCENDANTS(mbrName [, genLevNum | genLevName])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@IRR",
+      "MinArgs": 1,
+      "MaxArgs": 2,
+      "Syntax": "@IRR(cashflowMbr [, discountFlag])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@IRREX",
+      "MinArgs": 1,
+      "MaxArgs": 3,
+      "Syntax": "@IRREX(cashflowMbr [, guess] [, XrangeList])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@IRSIBLINGS",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@IRSIBLINGS(mbrName)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@ISACCTYPE",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@ISACCTYPE(acctTag)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@ISANCEST",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@ISANCEST(mbrName)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@ISATTRIBUTE",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@ISATTRIBUTE(attMbrName)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@ISCHILD",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@ISCHILD(mbrName)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@ISDESC",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@ISDESC(mbrName)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@ISGEN",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@ISGEN(dimName, genName | genNum)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@ISIANCEST",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@ISIANCEST(mbrName)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@ISIBLINGS",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@ISIBLINGS(mbrName)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@ISICHILD",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@ISICHILD(mbrName)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@ISIDESC",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@ISIDESC(mbrName)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@ISIPARENT",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@ISIPARENT(mbrName)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@ISISIBLING",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@ISISIBLING(mbrName)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@ISLEV",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@ISLEV(dimName, levName | levNum)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@ISMBR",
+      "MinArgs": 1,
+      "MaxArgs": -1,
+      "Syntax": "@ISMBR(mbrName | rangeList | mbrList)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@ISMBRUDA",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@ISMBRUDA(mbrName, UDAStr)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@ISMBRWITHATTR",
+      "MinArgs": 3,
+      "MaxArgs": 3,
+      "Syntax": "@ISMBRWITHATTR(dimName, operator, value)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@ISPARENT",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@ISPARENT(mbrName)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@ISRANGENONEMPTY",
+      "MinArgs": 1,
+      "MaxArgs": -1,
+      "Syntax": "@ISRANGENONEMPTY(XrangeList)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@ISSAMEGEN",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@ISSAMEGEN(mbrName)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@ISSAMELEV",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@ISSAMELEV(mbrName)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@ISSIBLING",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@ISSIBLING(mbrName)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@ISUDA",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@ISUDA(dimName, UDAStr)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@LANCESTORS",
+      "MinArgs": 1,
+      "MaxArgs": -1,
+      "Syntax": "@LANCESTORS(mbrList [, genLevNum])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@LDESCENDANTS",
+      "MinArgs": 1,
+      "MaxArgs": -1,
+      "Syntax": "@LDESCENDANTS(mbrList [, genLevNum])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@LEV",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@LEV(mbrName)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@LEVMBRS",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@LEVMBRS(dimName, levName | levNum)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@LIKE",
+      "MinArgs": 2,
+      "MaxArgs": 3,
+      "Syntax": "@LIKE(string, pattern [, dimName])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@LIST",
+      "MinArgs": 1,
+      "MaxArgs": -1,
+      "Syntax": "@LIST(argument, argument, ...)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@LN",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@LN(expression)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@LOG",
+      "MinArgs": 1,
+      "MaxArgs": 2,
+      "Syntax": "@LOG(expression [, base])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@LOG10",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@LOG10(expression)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@LSIBLINGS",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@LSIBLINGS(mbrName)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@MATCH",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@MATCH(mbrName | genName | levName, \"pattern\")",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@MAX",
+      "MinArgs": 1,
+      "MaxArgs": -1,
+      "Syntax": "@MAX(expList)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@MAXRANGE",
+      "MinArgs": 1,
+      "MaxArgs": 2,
+      "Syntax": "@MAXRANGE(mbrName [, XrangeList])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@MAXS",
+      "MinArgs": 2,
+      "MaxArgs": -1,
+      "Syntax": "@MAXS(SKIPNONE | SKIPMISSING | SKIPZERO | SKIPBOTH, expList)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@MAXSRANGE",
+      "MinArgs": 2,
+      "MaxArgs": 3,
+      "Syntax": "@MAXSRANGE(SKIPNONE | SKIPMISSING | SKIPZERO | SKIPBOTH, mbrName [, XrangeList])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@MBRCOMPARE",
+      "MinArgs": 2,
+      "MaxArgs": 3,
+      "Syntax": "@MBRCOMPARE(mbrList, tokenString [, mbrList])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@MBRPARENT",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@MBRPARENT(mbrName)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@MDALLOCATE",
+      "MinArgs": 5,
+      "MaxArgs": -1,
+      "Syntax": "@MDALLOCATE(amount, Ndim, allocationRange1 … allocationRangeN, basisMbr, [roundMbr], method [, methodParams] [, round [, numDigits] [, roundErr]])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@MDANCESTVAL",
+      "MinArgs": 3,
+      "MaxArgs": -1,
+      "Syntax": "@MDANCESTVAL(dimCount, dimName1, genLevNum1 … dimNameX, genLevNumX [, mbrName])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@MDPARENTVAL",
+      "MinArgs": 2,
+      "MaxArgs": -1,
+      "Syntax": "@MDPARENTVAL(numDim, dimName1 … dimNameX [, mbrName])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@MDSHIFT",
+      "MinArgs": 3,
+      "MaxArgs": -1,
+      "Syntax": "@MDSHIFT(mbrName, n, dimName, [range] [, n, dimName, [range] …])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@MEDIAN",
+      "MinArgs": 2,
+      "MaxArgs": -1,
+      "Syntax": "@MEDIAN(SKIPNONE | SKIPMISSING | SKIPZERO | SKIPBOTH, expList)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@MEMBER",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@MEMBER(String)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@MEMBERAT",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@MEMBERAT(mbrList, mbrPosition)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@MERGE",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@MERGE(list1, list2)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@MIN",
+      "MinArgs": 1,
+      "MaxArgs": -1,
+      "Syntax": "@MIN(expList)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@MINRANGE",
+      "MinArgs": 1,
+      "MaxArgs": 2,
+      "Syntax": "@MINRANGE(mbrName [, XrangeList])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@MINS",
+      "MinArgs": 2,
+      "MaxArgs": -1,
+      "Syntax": "@MINS(SKIPNONE | SKIPMISSING | SKIPZERO | SKIPBOTH, expList)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@MINSRANGE",
+      "MinArgs": 2,
+      "MaxArgs": 3,
+      "Syntax": "@MINSRANGE(SKIPNONE | SKIPMISSING | SKIPZERO | SKIPBOTH, mbrName [, XrangeList])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@MOD",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@MOD(mbrName1, mbrName2)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@MODE",
+      "MinArgs": 2,
+      "MaxArgs": -1,
+      "Syntax": "@MODE(SKIPNONE | SKIPMISSING | SKIPZERO | SKIPBOTH, expList)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@MOVAVG",
+      "MinArgs": 1,
+      "MaxArgs": 3,
+      "Syntax": "@MOVAVG(mbrName [, n [, XrangeList]])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@MOVMAX",
+      "MinArgs": 1,
+      "MaxArgs": 3,
+      "Syntax": "@MOVMAX(mbrName [, n [, XrangeList]])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@MOVMED",
+      "MinArgs": 1,
+      "MaxArgs": 3,
+      "Syntax": "@MOVMED(mbrName [, n [, XrangeList]])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@MOVMIN",
+      "MinArgs": 1,
+      "MaxArgs": 3,
+      "Syntax": "@MOVMIN(mbrName [, n [, XrangeList]])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@MOVSUM",
+      "MinArgs": 1,
+      "MaxArgs": 3,
+      "Syntax": "@MOVSUM(mbrName [, n [, XrangeList]])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@MOVSUMX",
+      "MinArgs": 1,
+      "MaxArgs": 4,
+      "Syntax": "@MOVSUMX(COPYFORWARD | TRAILMISSING | TRAILSUM, mbrName [, n [, XrangeList]])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@NAME",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@NAME(mbrName)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@NEXT",
+      "MinArgs": 1,
+      "MaxArgs": 3,
+      "Syntax": "@NEXT(mbrName [, n, XrangeList])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@NEXTS",
+      "MinArgs": 2,
+      "MaxArgs": 4,
+      "Syntax": "@NEXTS(SKIPNONE | SKIPMISSING | SKIPZERO | SKIPBOTH, mbrName [, n, XrangeList])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@NEXTSIBLING",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@NEXTSIBLING(mbrName)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@NONEMPTYTUPLE",
+      "MinArgs": 0,
+      "MaxArgs": -1,
+      "Syntax": "@NONEMPTYTUPLE([mbrName1, …])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@NOTEQUAL",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@NOTEQUAL(mbrName, mbrName)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@NPV",
+      "MinArgs": 3,
+      "MaxArgs": 4,
+      "Syntax": "@NPV(cashflowMbr, rateMbrConst, discountFlag [, XrangeList])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@PARENT",
+      "MinArgs": 1,
+      "MaxArgs": 2,
+      "Syntax": "@PARENT(dimName [, mbrName])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@PARENTVAL",
+      "MinArgs": 1,
+      "MaxArgs": 2,
+      "Syntax": "@PARENTVAL(dimName [, mbrName])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@POWER",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@POWER(expression, power)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@PREVSIBLING",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@PREVSIBLING(mbrName)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@PRIOR",
+      "MinArgs": 1,
+      "MaxArgs": 3,
+      "Syntax": "@PRIOR(mbrName [, n, XrangeList])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@PRIORS",
+      "MinArgs": 2,
+      "MaxArgs": 4,
+      "Syntax": "@PRIORS(SKIPNONE | SKIPMISSING | SKIPZERO | SKIPBOTH, mbrName [, n, XrangeList])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@PTD",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@PTD(XrangeList)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@QUERYBOTTOMUP",
+      "MinArgs": 0,
+      "MaxArgs": -1,
+      "Syntax": "@QUERYBOTTOMUP(...)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@RANGE",
+      "MinArgs": 1,
+      "MaxArgs": 2,
+      "Syntax": "@RANGE(mbrName [, XrangeList])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@RANGEFIRSTVAL",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@RANGEFIRSTVAL(SKIPNONE | SKIPMISSING | SKIPZERO | SKIPBOTH, XrangeList)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@RANGELASTVAL",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@RANGELASTVAL(SKIPNONE | SKIPMISSING | SKIPZERO | SKIPBOTH, XrangeList)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@RANK",
+      "MinArgs": 3,
+      "MaxArgs": -1,
+      "Syntax": "@RANK(SKIPNONE | SKIPMISSING | SKIPZERO | SKIPBOTH, value, expList)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@RDESCENDANTS",
+      "MinArgs": 1,
+      "MaxArgs": 2,
+      "Syntax": "@RDESCENDANTS(mbrName [, genLevNum | genLevName])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@RELATIVE",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@RELATIVE(mbrName, genLevNum)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@RELXRANGE",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@RELXRANGE(startOffset, endOffset)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@REMAINDER",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@REMAINDER(expression)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@REMOVE",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@REMOVE(list1, list2)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@RETURN",
+      "MinArgs": 1,
+      "MaxArgs": 2,
+      "Syntax": "@RETURN(\"ErrorMessage\" [, INFO | ERROR | WARNING])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@ROUND",
+      "MinArgs": 1,
+      "MaxArgs": 3,
+      "Syntax": "@ROUND(expression [, numDigits [, compatibility]])   (numDigits defaults to 0)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@RSIBLINGS",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@RSIBLINGS(mbrName)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@SANCESTVAL",
+      "MinArgs": 4,
+      "MaxArgs": 4,
+      "Syntax": "@SANCESTVAL(rootMbr, genLevNum, SKIPNONE | SKIPMISSING | SKIPZERO | SKIPBOTH, valueMbr)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@SHARE",
+      "MinArgs": 1,
+      "MaxArgs": -1,
+      "Syntax": "@SHARE(mbrList)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@SHIFT",
+      "MinArgs": 1,
+      "MaxArgs": 3,
+      "Syntax": "@SHIFT(mbrName [, n [, XrangeList]])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@SHIFTMINUS",
+      "MinArgs": 1,
+      "MaxArgs": 3,
+      "Syntax": "@SHIFTMINUS(mbrName [, n [, XrangeList]])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@SHIFTPLUS",
+      "MinArgs": 1,
+      "MaxArgs": 3,
+      "Syntax": "@SHIFTPLUS(mbrName [, n [, XrangeList]])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@SHIFTSIBLING",
+      "MinArgs": 1,
+      "MaxArgs": 2,
+      "Syntax": "@SHIFTSIBLING(mbrName [, n])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@SIBLINGS",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@SIBLINGS(mbrName)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@SLN",
+      "MinArgs": 3,
+      "MaxArgs": 4,
+      "Syntax": "@SLN(costMbr, salvageMbrConst, lifeMbrConst [, XrangeList])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@SPARENTVAL",
+      "MinArgs": 2,
+      "MaxArgs": 3,
+      "Syntax": "@SPARENTVAL(SKIPNONE | SKIPMISSING | SKIPZERO | SKIPBOTH, dimName [, mbrName])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@SPLINE",
+      "MinArgs": 1,
+      "MaxArgs": 4,
+      "Syntax": "@SPLINE(YmbrName [, s [, XmbrName [, XrangeList]]])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@STDEV",
+      "MinArgs": 2,
+      "MaxArgs": -1,
+      "Syntax": "@STDEV(SKIPNONE | SKIPMISSING | SKIPZERO | SKIPBOTH, expList)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@STDEVP",
+      "MinArgs": 2,
+      "MaxArgs": -1,
+      "Syntax": "@STDEVP(SKIPNONE | SKIPMISSING | SKIPZERO | SKIPBOTH, expList)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@STDEVRANGE",
+      "MinArgs": 2,
+      "MaxArgs": 3,
+      "Syntax": "@STDEVRANGE(SKIPNONE | SKIPMISSING | SKIPZERO | SKIPBOTH, mbrName [, XrangeList])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@SUBSTRING",
+      "MinArgs": 2,
+      "MaxArgs": 3,
+      "Syntax": "@SUBSTRING(String, StartPosition [, EndPosition])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@SUM",
+      "MinArgs": 1,
+      "MaxArgs": -1,
+      "Syntax": "@SUM(expList)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@SUMRANGE",
+      "MinArgs": 1,
+      "MaxArgs": 2,
+      "Syntax": "@SUMRANGE(mbrName [, XrangeList])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@SYD",
+      "MinArgs": 4,
+      "MaxArgs": 5,
+      "Syntax": "@SYD(costMbr, salvageMbrConst, lifeMbrConst, periodMbrConst [, XrangeList])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@TODATE",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@TODATE(formatString, dateString)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@TODATEEX",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@TODATEEX(formatString, dateString)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@TODAY",
+      "MinArgs": 0,
+      "MaxArgs": 0,
+      "Syntax": "@TODAY()",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@TREND",
+      "MinArgs": 1,
+      "MaxArgs": -1,
+      "Syntax": "@TREND(Ylist, [Xlist], [weightList], [Xlist2], [XrangeList], [method])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@TRUNCATE",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@TRUNCATE(expression)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@UDA",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@UDA(dimName, UDAStr)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@VAR",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@VAR(mbrName1, mbrName2)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@VARPER",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@VARPER(mbrName1, mbrName2)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@VARIANCE",
+      "MinArgs": 2,
+      "MaxArgs": -1,
+      "Syntax": "@VARIANCE(SKIPNONE | SKIPMISSING | SKIPZERO | SKIPBOTH, expList)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@VARIANCEP",
+      "MinArgs": 2,
+      "MaxArgs": -1,
+      "Syntax": "@VARIANCEP(SKIPNONE | SKIPMISSING | SKIPZERO | SKIPBOTH, expList)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@WITHATTR",
+      "MinArgs": 3,
+      "MaxArgs": 3,
+      "Syntax": "@WITHATTR(dimName, operator, value)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@XRANGE",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@XRANGE(mbrName1, mbrName2)",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@XREF",
+      "MinArgs": 1,
+      "MaxArgs": -1,
+      "Syntax": "@XREF(locationAlias [, mbrList])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@XWRITE",
+      "MinArgs": 2,
+      "MaxArgs": -1,
+      "Syntax": "@XWRITE(expression, locationAlias [, mbrList])",
+      "Source": "Essbase"
+    },
+    {
+      "Name": "@CalcMgrBitAnd",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrBitAnd(number1,number2)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrBitCompliment",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrBitCompliment(number1)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrBitExBoolOR",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrBitExBoolOR(number1,number2)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrBitExOR",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrBitExOR(number1,number2)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrBitOR",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrBitOR(number1,number2)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrBitShiftLeft",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrBitShiftLeft(number1,number2)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrBitShiftRight",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrBitShiftRight(number1,number2)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrBitUnsignedShiftRight",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrBitUnsignedShiftRight(number1,number2)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrCounterAddNumber",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrCounterAddNumber(number)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrCounterAddText",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrCounterAddText(text)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrCounterClear",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrCounterClear(key)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrCounterClearAll",
+      "MinArgs": 0,
+      "MaxArgs": 0,
+      "Syntax": "@CalcMgrCounterClearAll()",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrCounterClearKey",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrCounterClearKey(key)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrCounterDecrement",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrCounterDecrement(key)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrCounterDecrementKey",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrCounterDecrementKey(key)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrCounterGetKeyNumber",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrCounterGetKeyNumber(key, missing_value)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrCounterGetKeyText",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrCounterGetKeyText(key,missing_value)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrCounterGetNumber",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrCounterGetNumber(key,missingValue)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrCounterGetText",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrCounterGetText(key,missing_value)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrCounterIncrement",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrCounterIncrement(key)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrCounterIncrementKey",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrCounterIncrementKey(key)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrCounterUpdate",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrCounterUpdate(key, number)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrCounterUpdateNumber",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrCounterUpdateNumber(key, number)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrCounterUpdateNumberText",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrCounterUpdateNumberText(key,number)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrCounterUpdateText",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrCounterUpdateText(key, text)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrAddDate",
+      "MinArgs": 4,
+      "MaxArgs": 4,
+      "Syntax": "@CalcMgrAddDate(date, years, months, days)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrAddDatePart",
+      "MinArgs": 3,
+      "MaxArgs": 3,
+      "Syntax": "@CalcMgrAddDatePart(date,date_part, amountToAdd)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrAddDays",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrAddDays(date, daysToAdd)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrAddMonths",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrAddMonths(date, monthsToAdd)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrAddWeeks",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrAddWeeks(date, weeksToAdd)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrAddYears",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrAddYears(date, yearsToAdd)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrDateDiff",
+      "MinArgs": 3,
+      "MaxArgs": 3,
+      "Syntax": "@CalcMgrDateDiff(fromDate,toDate,datePart)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrDatesToExcel",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrDatesToExcel(dates)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrDateTimesToExcel",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrDateTimesToExcel(dates)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrDateTimeToExcel",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrDateTimeToExcel(date)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrDateToExcel",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrDateToExcel(date)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrDateToString",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrDateToString(date, format)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrDaysBetween",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrDaysBetween(fromDate,toDate)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrDaysDiff",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrDaysDiff(fromDate,toDate)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrDiffDate",
+      "MinArgs": 3,
+      "MaxArgs": 3,
+      "Syntax": "@CalcMgrDiffDate(fromDate,toDate,datePart)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelADD",
+      "MinArgs": 3,
+      "MaxArgs": 3,
+      "Syntax": "@CalcMgrExcelADD(date, amount, what)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelDATE",
+      "MinArgs": 3,
+      "MaxArgs": 3,
+      "Syntax": "@CalcMgrExcelDATE(year,month,day)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelDATEDIF",
+      "MinArgs": 3,
+      "MaxArgs": 3,
+      "Syntax": "@CalcMgrExcelDATEDIF(start_date, end_date,unit)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelDAYOFYEAR",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrExcelDAYOFYEAR(Date)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelDAYS360",
+      "MinArgs": 3,
+      "MaxArgs": 3,
+      "Syntax": "@CalcMgrExcelDAYS360(start_date, end_date, method)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelDAYSINMONTH",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrExcelDAYSINMONTH(date)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelEOMONTH",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrExcelEOMONTH(dateValue, adjustmentMonths)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelHOUR",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrExcelHOUR(date)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelMINUTE",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrExcelMINUTE(date)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelMONTH",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrExcelMONTH(Date)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelNETWORKDAYS",
+      "MinArgs": 3,
+      "MaxArgs": 3,
+      "Syntax": "@CalcMgrExcelNETWORKDAYS(startDate, endDate, holidays)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelSECOND",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrExcelSECOND(date)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelToDate",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrExcelToDate(excel_date)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelToDateTime",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrExcelToDateTime(excel_date)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelWEEKDAY",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrExcelWEEKDAY(serial_number, return_type)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelWEEKNUM",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrExcelWEEKNUM(date, method)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelWORKDAY",
+      "MinArgs": 3,
+      "MaxArgs": 3,
+      "Syntax": "@CalcMgrExcelWORKDAY(startDate, days, holidays)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelYEAR",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrExcelYEAR(date)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelYEARFRAC",
+      "MinArgs": 3,
+      "MaxArgs": 3,
+      "Syntax": "@CalcMgrExcelYEARFRAC(startDate, endDate, basis)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrGetCurrentDate",
+      "MinArgs": 0,
+      "MaxArgs": 0,
+      "Syntax": "@CalcMgrGetCurrentDate()",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrGetCurrentDateTime",
+      "MinArgs": 0,
+      "MaxArgs": 0,
+      "Syntax": "@CalcMgrGetCurrentDateTime()",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrGetCurrentDateTimeTZ",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrGetCurrentDateTimeTZ(timeZone)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrGetCurrentDateTZ",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrGetCurrentDateTZ(timeZone)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrGetCustomDate",
+      "MinArgs": 3,
+      "MaxArgs": 3,
+      "Syntax": "@CalcMgrGetCustomDate(year, month, day)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrGetCustomDateTime",
+      "MinArgs": 6,
+      "MaxArgs": 6,
+      "Syntax": "@CalcMgrGetCustomDateTime(year, month, day, hour, min, sec)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrGetDatePart",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrGetDatePart(date, date_part_ex)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrGetDateTimePart",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrGetDateTimePart(date, date_part_ex)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrGetDay",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrGetDay(date)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrGetDayOfYear",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrGetDayOfYear(date)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrGetFormattedDate",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrGetFormattedDate(date, format)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrGetMaxDaysInMonth",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrGetMaxDaysInMonth(date)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrGetMonth",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrGetMonth(date)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrGetStringFormattedDateTime",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrGetStringFormattedDateTime(date, format)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrGetWeekOfMonth",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrGetWeekOfMonth(date)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrGetWeekOfYear",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrGetWeekOfYear(date)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrGetYear",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrGetYear(date)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrIsLeapYear",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrIsLeapYear(date)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrMonthsBetween",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrMonthsBetween(fromDate,toDate)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrMonthsDiff",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrMonthsDiff(fromDate,toDate)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrRollDate",
+      "MinArgs": 3,
+      "MaxArgs": 3,
+      "Syntax": "@CalcMgrRollDate(date,date_part,up)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrRollDay",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrRollDay(date,up)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrRollMonth",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrRollMonth(date,up)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrRollYear",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrRollYear(date,up)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrWeeksBetween",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrWeeksBetween(fromDate,toDate)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrWeeksDiff",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrWeeksDiff(fromDate,toDate)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrYearsBetween",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrYearsBetween(fromDate,toDate)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrYearsDiff",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrYearsDiff(fromDate,toDate)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelACCRINT",
+      "MinArgs": 8,
+      "MaxArgs": 8,
+      "Syntax": "@CalcMgrExcelACCRINT(issue, firstinterest, settlement, rate, par, frequency, basis, method)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelACCRINTM",
+      "MinArgs": 5,
+      "MaxArgs": 5,
+      "Syntax": "@CalcMgrExcelACCRINTM(issue, settlement, rate, par, basis)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelAMORDEGRC",
+      "MinArgs": 7,
+      "MaxArgs": 7,
+      "Syntax": "@CalcMgrExcelAMORDEGRC(cost, purchased, firstPeriod, salvage, period, rate, basis)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelAMORLINC",
+      "MinArgs": 7,
+      "MaxArgs": 7,
+      "Syntax": "@CalcMgrExcelAMORLINC(cost, date_purchased, first_period, salvage, period, rate, basis)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelCOUPDAYBS",
+      "MinArgs": 4,
+      "MaxArgs": 4,
+      "Syntax": "@CalcMgrExcelCOUPDAYBS(settlement, maturity, frequency, basis)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelCOUPDAYS",
+      "MinArgs": 4,
+      "MaxArgs": 4,
+      "Syntax": "@CalcMgrExcelCOUPDAYS(settlement, maturity, frequency, basis)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelCOUPDAYSNC",
+      "MinArgs": 4,
+      "MaxArgs": 4,
+      "Syntax": "@CalcMgrExcelCOUPDAYSNC(settlement, maturity, frequency, basis)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelCOUPNCD",
+      "MinArgs": 4,
+      "MaxArgs": 4,
+      "Syntax": "@CalcMgrExcelCOUPNCD(settlement, maturity, frequency, basis)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelCOUPNUM",
+      "MinArgs": 4,
+      "MaxArgs": 4,
+      "Syntax": "@CalcMgrExcelCOUPNUM(settlement, maturity, frequency, basis)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelCOUPPCD",
+      "MinArgs": 4,
+      "MaxArgs": 4,
+      "Syntax": "@CalcMgrExcelCOUPPCD(settlement, maturity, frequency, basis)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelCUMIPMT",
+      "MinArgs": 6,
+      "MaxArgs": 6,
+      "Syntax": "@CalcMgrExcelCUMIPMT(rate, nper, pv, start_period, end_period, type)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelCUMPRINC",
+      "MinArgs": 6,
+      "MaxArgs": 6,
+      "Syntax": "@CalcMgrExcelCUMPRINC(rate, per, nper, pv, fv, type)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelDB",
+      "MinArgs": 5,
+      "MaxArgs": 5,
+      "Syntax": "@CalcMgrExcelDB(cost, salvage, life, period, month)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelDDB",
+      "MinArgs": 5,
+      "MaxArgs": 5,
+      "Syntax": "@CalcMgrExcelDDB(cost, salvage, life, period, factor)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelDISC",
+      "MinArgs": 5,
+      "MaxArgs": 5,
+      "Syntax": "@CalcMgrExcelDISC(settlement, maturity, pr, redemption, basis)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelDOLLARDE",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrExcelDOLLARDE(fractional_dollar,fraction)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelDOLLARFR",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrExcelDOLLARFR(decimal_dollar, fraction)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelDURATION",
+      "MinArgs": 6,
+      "MaxArgs": 6,
+      "Syntax": "@CalcMgrExcelDURATION(settlement, maturity, coupon, yld, frequency, basis)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelEFFECT",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrExcelEFFECT(nominal_rate, npery)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelFV",
+      "MinArgs": 5,
+      "MaxArgs": 5,
+      "Syntax": "@CalcMgrExcelFV(rate, nper, pmt, pv, type)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelFVSCHEDULE",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrExcelFVSCHEDULE(principal, schedule)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelINTRATE",
+      "MinArgs": 5,
+      "MaxArgs": 5,
+      "Syntax": "@CalcMgrExcelINTRATE(settlement, maturity, investment, redemption, basis)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelIRR",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrExcelIRR(values, guess)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelISPMT",
+      "MinArgs": 4,
+      "MaxArgs": 4,
+      "Syntax": "@CalcMgrExcelISPMT(rate, per, nper, pv)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelMDURATION",
+      "MinArgs": 6,
+      "MaxArgs": 6,
+      "Syntax": "@CalcMgrExcelMDURATION(settlement,maturity,coupon,yld,frequency,basis)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelMIRR",
+      "MinArgs": 3,
+      "MaxArgs": 3,
+      "Syntax": "@CalcMgrExcelMIRR(values, finance_rate, reinvest_rate)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelNPER",
+      "MinArgs": 5,
+      "MaxArgs": 5,
+      "Syntax": "@CalcMgrExcelNPER(rate, pmt, pv, fv, type)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelNPV",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrExcelNPV(rate, values)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelPMT",
+      "MinArgs": 5,
+      "MaxArgs": 5,
+      "Syntax": "@CalcMgrExcelPMT(rate, nper, pv, fv, type)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelPPMT",
+      "MinArgs": 6,
+      "MaxArgs": 6,
+      "Syntax": "@CalcMgrExcelPPMT(rate, per, nper, pv, fv, type)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelPRICE",
+      "MinArgs": 7,
+      "MaxArgs": 7,
+      "Syntax": "@CalcMgrExcelPRICE(settlement, maturity, rate, yld, redemption, frequency, basis)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelPRICEDISC",
+      "MinArgs": 5,
+      "MaxArgs": 5,
+      "Syntax": "@CalcMgrExcelPRICEDISC(settlement, maturity, discount, redemption, basis)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelPRICEMAT",
+      "MinArgs": 6,
+      "MaxArgs": 6,
+      "Syntax": "@CalcMgrExcelPRICEMAT(settlement, maturity, issue, rate, yld, basis)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelPV",
+      "MinArgs": 5,
+      "MaxArgs": 5,
+      "Syntax": "@CalcMgrExcelPV(rate, nper, pmt, fv, type)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelRATE",
+      "MinArgs": 6,
+      "MaxArgs": 6,
+      "Syntax": "@CalcMgrExcelRATE(nper, pmt, pv, fv, type, guess)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelRECEIVED",
+      "MinArgs": 5,
+      "MaxArgs": 5,
+      "Syntax": "@CalcMgrExcelRECEIVED(settlement, maturity, investment, discount, basis)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelSLN",
+      "MinArgs": 3,
+      "MaxArgs": 3,
+      "Syntax": "@CalcMgrExcelSLN(cost, salvage, life)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelSYD",
+      "MinArgs": 4,
+      "MaxArgs": 4,
+      "Syntax": "@CalcMgrExcelSYD(cost, salvage, life, per)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelTBILLEQ",
+      "MinArgs": 3,
+      "MaxArgs": 3,
+      "Syntax": "@CalcMgrExcelTBILLEQ(settlement, maturity, discount)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelTBILLPRICE",
+      "MinArgs": 3,
+      "MaxArgs": 3,
+      "Syntax": "@CalcMgrExcelTBILLPRICE(settlement, maturity, discount)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelTBILLYIELD",
+      "MinArgs": 3,
+      "MaxArgs": 3,
+      "Syntax": "@CalcMgrExcelTBILLYIELD(settlement, maturity, pr)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelXIRR",
+      "MinArgs": 3,
+      "MaxArgs": 3,
+      "Syntax": "@CalcMgrExcelXIRR(values, dates, guess)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelXNPV",
+      "MinArgs": 3,
+      "MaxArgs": 3,
+      "Syntax": "@CalcMgrExcelXNPV(rate, values, dates)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelYIELD",
+      "MinArgs": 7,
+      "MaxArgs": 7,
+      "Syntax": "@CalcMgrExcelYIELD(settlement, maturity, rate, pr, redemption, frequency, basis)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelYIELDDISC",
+      "MinArgs": 5,
+      "MaxArgs": 5,
+      "Syntax": "@CalcMgrExcelYIELDDISC(settlement, maturity, pr, redemption, basis)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelYIELDMAT",
+      "MinArgs": 6,
+      "MaxArgs": 6,
+      "Syntax": "@CalcMgrExcelYIELDMAT(settlement, maturity, issue, rate, pr, basis)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrIsValidMember",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrIsValidMember(Member Name)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrIsValidSLMember",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrIsValidSLMember(Smartlist Value)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrLogMessageTrace",
+      "MinArgs": 1,
+      "MaxArgs": -1,
+      "Syntax": "@CalcMgrLogMessageTrace(Member Names)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrSLMember",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrSLMember(Smartlist Value)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelCEILING",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrExcelCEILING(number, significance)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelCOMBIN",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrExcelCOMBIN(number, number_chosen)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelEVEN",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrExcelEVEN(number)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelFACT",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrExcelFACT(number)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelFLOOR",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrExcelFLOOR(number, significance)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelGCD",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrExcelGCD(numbers)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelLCM",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrExcelLCM(numbers)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelMROUND",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrExcelMROUND(number, num_digits)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelMULTINOMIAL",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrExcelMULTINOMIAL(numbers)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelODD",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrExcelODD(number)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelPOWER",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrExcelPOWER(number, power)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelPRODUCT",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrExcelPRODUCT(numbers)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelROUNDDOWN",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrExcelROUNDDOWN(number, num_digits)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelROUNDUP",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrExcelROUNDUP(number, num_digits)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelSQRT",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrExcelSQRT(number)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelSQRTPI",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrExcelSQRTPI(number)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelSUMPRODUCT",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrExcelSUMPRODUCT(values1, values2)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelSUMSQ",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrExcelSUMSQ(numbers)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelAVEDEV",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrExcelAVEDEV(numbers)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelBINOMDIST",
+      "MinArgs": 4,
+      "MaxArgs": 4,
+      "Syntax": "@CalcMgrExcelBINOMDIST(successes, trials, probSuccess, cumulative)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelDEVSQ",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrExcelDEVSQ(numbers)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelLARGE",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrExcelLARGE(values, rank)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelMEDIAN",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrExcelMEDIAN(values)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelNORMSDIST",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrExcelNORMSDIST(value)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelNORMSINV",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrExcelNORMSINV(probability)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelPERCENTILE",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrExcelPERCENTILE(values,percentile)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelPERCENTRANK",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrExcelPERCENTRANK(values, percentile)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelRANK",
+      "MinArgs": 3,
+      "MaxArgs": 3,
+      "Syntax": "@CalcMgrExcelRANK(value, values, order)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelSMALL",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrExcelSMALL(values, rank)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelSTDEV",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrExcelSTDEV(values)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelVAR",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrExcelVAR(values)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrExcelVARP",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrExcelVARP(values)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrIsFinite",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrIsFinite(doubleNumber)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrCompare",
+      "MinArgs": 3,
+      "MaxArgs": 3,
+      "Syntax": "@CalcMgrCompare(text1, text2,ignoreCase)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrConcat",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrConcat(text1, text2)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrDecimalFormat",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrDecimalFormat(formatString, value)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrDoubleFromString",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrDoubleFromString(text)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrDoubleToString",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrDoubleToString(doubleNumber)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrDQuote",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrDQuote(text)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrEndsWith",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrEndsWith(text, suffix)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrFindFirst",
+      "MinArgs": 3,
+      "MaxArgs": 3,
+      "Syntax": "@CalcMgrFindFirst(text, regExpr, ignoreCase)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrFindLast",
+      "MinArgs": 3,
+      "MaxArgs": 3,
+      "Syntax": "@CalcMgrFindLast(text, regExpr, ignoreCase)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrFormatDouble",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrFormatDouble(formatString, value)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrGetListCount",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrGetListCount(list)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrGetListItem",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrGetListItem(list,index)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrIndexOf",
+      "MinArgs": 3,
+      "MaxArgs": 3,
+      "Syntax": "@CalcMgrIndexOf(text,searchText,begIndex)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrIntegerToString",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrIntegerToString(integerNumber)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrLastIndexOf",
+      "MinArgs": 3,
+      "MaxArgs": 3,
+      "Syntax": "@CalcMgrLastIndexOf(text,searchText,begIndex)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrLowercase",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrLowercase(text)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrMatches",
+      "MinArgs": 3,
+      "MaxArgs": 3,
+      "Syntax": "@CalcMgrMatches(text, regExpr, ignoreCase)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrMessageFormat",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrMessageFormat(text, parameters)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrPadText",
+      "MinArgs": 4,
+      "MaxArgs": 4,
+      "Syntax": "@CalcMgrPadText(text,length,padText,append)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrRemoveDQuotes",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrRemoveDQuotes(text)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrRemoveQuotes",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrRemoveQuotes(text)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrRemoveSQuotes",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrRemoveSQuotes(text)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrReplaceAll",
+      "MinArgs": 3,
+      "MaxArgs": 3,
+      "Syntax": "@CalcMgrReplaceAll(text, regExpr, replacement)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrReplaceFirst",
+      "MinArgs": 3,
+      "MaxArgs": 3,
+      "Syntax": "@CalcMgrReplaceFirst(text, regExpr, replacement)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrSortAndReturn",
+      "MinArgs": 4,
+      "MaxArgs": 4,
+      "Syntax": "@CalcMgrSortAndReturn(list,values,topN,sortAscending)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrSortList",
+      "MinArgs": 3,
+      "MaxArgs": 3,
+      "Syntax": "@CalcMgrSortList(list,caseSensitive,sortAscending)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrSortValues",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrSortValues(values,sortAscending)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrSplit",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrSplit(text, regex)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrSQuote",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrSQuote(text)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrStartsWith",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrStartsWith(text, prefix)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrStringsToString",
+      "MinArgs": 2,
+      "MaxArgs": 2,
+      "Syntax": "@CalcMgrStringsToString(strings, seperator)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrSubstring",
+      "MinArgs": 3,
+      "MaxArgs": 3,
+      "Syntax": "@CalcMgrSubstring(text, startIndex, endIndex)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrTextLength",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrTextLength(text)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrTrim",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrTrim(text)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrUppercase",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrUppercase(text)",
+      "Source": "Calculation Manager"
+    },
+    {
+      "Name": "@CalcMgrGetIntegerFromString",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@CalcMgrGetIntegerFromString(text)",
+      "Source": "Calculation Manager (undocumented — observed in use)"
+    },
+    {
+      "Name": "@HSPNUMTOSTRING",
+      "MinArgs": 1,
+      "MaxArgs": 1,
+      "Syntax": "@HspNumToString(number)",
+      "Source": "Planning"
+    }
+  ],
+  "Constants": [
+    "@_TRUE",
+    "@_FALSE"
+  ],
+  "Blocks": [
+    {
+      "Open": "FIX",
+      "Close": "ENDFIX",
+      "Middle": [],
+      "RequiresMemberBlock": false
+    },
+    {
+      "Open": "FIXPARALLEL",
+      "Close": "ENDFIXPARALLEL",
+      "Middle": [],
+      "RequiresMemberBlock": false
+    },
+    {
+      "Open": "EXCLUDE",
+      "Close": "ENDEXCLUDE",
+      "Middle": [],
+      "RequiresMemberBlock": false
+    },
+    {
+      "Open": "LOOP",
+      "Close": "ENDLOOP",
+      "Middle": [],
+      "RequiresMemberBlock": false
+    },
+    {
+      "Open": "IF",
+      "Close": "ENDIF",
+      "Middle": [
+        "ELSEIF",
+        "ELSE"
+      ],
+      "RequiresMemberBlock": true
+    }
+  ],
+  "Commands": [
+    "AGG",
+    "ARRAY",
+    "CALC ALL",
+    "CALC AVERAGE",
+    "CALC DIM",
+    "CALC FIRST",
+    "CALC LAST",
+    "CALC TWOPASS",
+    "CCONV",
+    "CLEARBLOCK",
+    "CLEARCCTRACK",
+    "CLEARDATA",
+    "DATACOPY",
+    "DATAEXPORT",
+    "DATAEXPORTCOND",
+    "DATAIMPORTBIN",
+    "DATAMERGE",
+    "POSTFIXPARALLEL",
+    "THREADVAR",
+    "USE_MDX_INSERT",
+    "VAR"
+  ],
+  "SetOptions": [
+    "AGGMISSG",
+    "CACHE",
+    "CALCDIAGNOSTICS",
+    "CALCPARALLEL",
+    "CALCTASKDIMS",
+    "CCTRACKCALC",
+    "CLEARUPDATESTATUS",
+    "COPYMISSINGBLOCK",
+    "CREATEBLOCKONEQ",
+    "CREATENONMISSINGBLK",
+    "DATAEXPORTOPTIONS",
+    "DATAIMPORTIGNORETIMESTAMP",
+    "EMPTYMEMBERSETS",
+    "FRMLBOTTOMUP",
+    "FRMLRTDYNAMIC",
+    "HYBRIDBSOINCALCSCRIPT",
+    "MSG",
+    "NOTICE",
+    "REMOTECALC",
+    "RUNTIMESUBVARS",
+    "SCAPERSPECTIVE",
+    "TRACE",
+    "TRACEID",
+    "UPDATECALC",
+    "UPTOLOCAL",
+    "LOCKBLOCK",
+    "CALCHASHTBL",
+    "MSG",
+    "NOTICE"
+  ]
+}
