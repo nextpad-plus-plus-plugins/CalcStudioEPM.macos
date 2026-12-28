@@ -19,10 +19,10 @@ using namespace cse;
 intptr_t sendNpp(uint32_t msg, uintptr_t wParam, intptr_t lParam) {
     return g_npp._sendMessage ? g_npp._sendMessage(g_npp._nppHandle, msg, wParam, lParam) : 0;
 }
-intptr_t sendSci(void* sci, uint32_t msg, uintptr_t wParam, intptr_t lParam) {
+intptr_t sendSci(NppHandle sci, uint32_t msg, uintptr_t wParam, intptr_t lParam) {
     return g_npp._sendMessage ? g_npp._sendMessage(sci, msg, wParam, lParam) : 0;
 }
-void* currentScintilla() {
+NppHandle currentScintilla() {
     int view = 0;
     sendNpp(NPPM_GETCURRENTSCINTILLA, 0, (intptr_t)&view);
     return view == 0 ? g_npp._scintillaMainHandle : g_npp._scintillaSecondHandle;
@@ -38,7 +38,7 @@ std::string pluginsConfigDir() { return nppString(NPPM_GETPLUGINSCONFIGDIR); }
 std::string nppSettingsDir() { return nppString(NPPM_GETNPPSETTINGSDIRPATH); }
 std::string pluginHomePath() { return nppString(NPPM_GETPLUGINHOMEPATH); }
 
-std::string editorText(void* sci) {
+std::string editorText(NppHandle sci) {
     intptr_t len = sendSci(sci, SCI_GETTEXTLENGTH);
     if (len <= 0) return "";
     std::string out((size_t)len + 1, '\0');

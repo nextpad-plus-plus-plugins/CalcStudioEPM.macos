@@ -24,13 +24,13 @@ extern NppData g_npp;
 extern bool g_nppReady;
 
 intptr_t sendNpp(uint32_t msg, uintptr_t wParam = 0, intptr_t lParam = 0);
-intptr_t sendSci(void* sci, uint32_t msg, uintptr_t wParam = 0, intptr_t lParam = 0);
-void* currentScintilla();
+intptr_t sendSci(NppHandle sci, uint32_t msg, uintptr_t wParam = 0, intptr_t lParam = 0);
+NppHandle currentScintilla();
 
 // Common host queries.
 std::string nppString(uint32_t msg, size_t cap = 4096);              // NPPM_GET… (size_t, char*)
 std::string activeFilePath();                                        // "" when none
-std::string editorText(void* sci);
+std::string editorText(NppHandle sci);
 std::string pluginsConfigDir();
 std::string nppSettingsDir();
 std::string pluginHomePath();
