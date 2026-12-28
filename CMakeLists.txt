@@ -87,3 +87,9 @@ install(DIRECTORY assets/ DESTINATION "${PLUGIN_INSTALL_DIR}"
 
 enable_testing()
 add_test(NAME core_tests COMMAND core_tests)
+
+# Probe-slot helper: writes the Calc Script UDL files into a settings dir.
+add_executable(gen_udl EXCLUDE_FROM_ALL tools/gen_udl.mm)
+target_compile_options(gen_udl PRIVATE -fobjc-arc)
+target_include_directories(gen_udl PRIVATE src/core)
+target_link_libraries(gen_udl PRIVATE cse_core)
